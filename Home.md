@@ -2,9 +2,21 @@
 
 + Learn IR practically
 + Utilize modern Java
-+ Produce a competent desktop search software for Linux
++ Produce competent desktop search software for Linux
 
 # Decisions
+
+## Using Swing with FlatLaf
+
+Swing:
+* Based on existing Swing applications, it is capable enough to use and it isn't going anywhere.
+* The FlatLaf looks very professional
+* Shipped with JDK, nice, without the hassle of using some packager. 
+
+JavaFX
+* doesn't seem to have a future 
+* There is 0 visible usage from my side, other than in education or demos)
+* Problematic deployment!
 
 ## debian
 
